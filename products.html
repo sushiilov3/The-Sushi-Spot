@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>The Sushi Spot - Products</title>
+  <style>
+    body {
+      background-color: #e6d5b8;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #3b2f2f;
+    }
+
+    header {
+      background-color: #3b2f2f;
+      color: #e6d5b8;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav a {
+      color: #e6d5b8;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    nav a:hover {
+      color: #f76c6c;
+    }
+
+    h2 {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .products {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+
+    .product {
+      background-color: #fff5e4;
+      border-radius: 10px;
+      padding: 15px;
+      margin: 10px;
+      width: 220px;
+      text-align: center;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .product img {
+      width: 100%;
+      height: 150px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    button {
+      background-color: #3b2f2f;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      margin-top: 8px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #f76c6c;
+    }
+
+    footer {
+      background-color: #3b2f2f;
+      color: #e6d5b8;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+
+  <script>
+    function orderNow(item) {
+      alert("You ordered " + item + "! Thank you for choosing The Sushi Spot 🍣");
+    }
+  </script>
+</head>
+
+<body>
+  <header>
+    <h1>The Sushi Spot 🍣</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <h2>Our Best Sellers!</h2>
+
+  <div class="products">
+
+    <div class="product">
+      <img src="https://i.ytimg.com/vi/xonpPFZ2unQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLASiz28M1CeqD8Yk8GqGKTBP86OjQ" alt="California Maki">
+      <h3>California Maki</h3>
+      <p>₱285 / roll</p>
+      <button onclick="orderNow('California Maki')">Order Now</button>
+    </div>
+
+    <div class="product">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_fkMUMzmrOkGT8la83mCjW6s-Vkv7iHMZWw&s" alt="Spicy Tuna Roll">
+      <h3>Spicy Tuna Roll</h3>
+      <p>₱250 / roll</p>
+      <button onclick="orderNow('Spicy Tuna Roll')">Order Now</button>
+    </div>
+
+    <div class="product">
+      <img src="https://cdn.tasteatlas.com/images/dishes/ef30d84ca9f04834917378c56630c6da.jpg" alt="Salmon Nigiri">
+      <h3>Salmon Nigiri</h3>
+      <p>₱160 / 2 pcs</p>
+      <button onclick="orderNow('Salmon Nigiri')">Order Now</button>
+    </div>
+
+    <div class="product">
+      <img src="https://apimenu3.haikutheasiankitchen.com/uploads/images/ebi%20tempura%20maki.jpg" alt="Ebi Tempura Roll">
+      <h3>Ebi Tempura Roll</h3>
+      <p>₱290 / roll</p>
+      <button onclick="orderNow('Ebi Tempura Roll')">Order Now</button>
+    </div>
+
+    <div class="product">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUbKjUY3aTxhLjt7EhqEEn0vpjFvWP439jUA&s" alt="Tuna Roll">
+      <h3>Dragon Roll</h3>
+      <p>₱350 / roll</p>
+      <button onclick="orderNow('Dragon Roll')">Order Now</button>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2025 The Sushi Spot | Taste the freshness!</p>
+  </footer>
+</body>
+</html>
